@@ -1,0 +1,17 @@
+{
+  "name": "Platformer Studio",
+  "short_name": "Platformer",
+  "description": "Action-packed 2D platformer with 15 worlds, Nano mode, Jetpack flight, 3 boss battles, and level creator.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

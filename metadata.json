@@ -1,0 +1,6 @@
+{
+  "name": "Platformer Studio",
+  "description": "An action-packed 2D platformer featuring 20 handcrafted worlds with custom themes & gradient designs, Nano Mini mode, Cyber Robot, Jetpack flight, 4 epic boss battles including the Omega Overlord, achievements system, character customization, and a full level creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
